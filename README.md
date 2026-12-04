@@ -27,3 +27,9 @@ Son surumu indirdikten sonra mevcut Navio uygulamasinin uzerine kur. Android gun
 ## Guvenlik
 
 APK'yi yalnizca bu GitHub reposunun [Resmi Releases sayfasindan](https://github.com/1eminzdmr/navio-android/releases) indir.
+
+## Gizlilik, guvenlik ve telif
+
+Navio konum, harita, adres arama, yakin yerler ve rota servislerinden yararlanir. Hesap acildiginda Supabase bulut esitlemesi de kullanilabilir. Hangi verilerin cihazda veya sunucularda saklandigi, ucuncu taraf servis adresleri, izinler, guvenlik sinirlari ve telif/atif bilgileri icin [Gizlilik, Guvenlik ve Telif Bildirimi](PRIVACY_SECURITY.md) belgesini inceleyin.
+
+APK'yi yalnizca bu deponun [resmi Releases sayfasindan](https://github.com/1eminzdmr/navio-android/releases) indirin.
