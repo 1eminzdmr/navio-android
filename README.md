@@ -4,7 +4,7 @@ Navio, Android icin harita ve navigasyon uygulamasidir. Bu depoda kaynak kodu de
 
 ## APK indir
 
-[![Android APK indir](https://img.shields.io/badge/Android-APK%20indir-3DDC84?logo=android&logoColor=white)](https://github.com/oyunyollari/navio-android/releases/latest/download/Navio-Mobil.apk)
+[![Android APK indir](https://img.shields.io/badge/Android-APK%20indir-3DDC84?logo=android&logoColor=white)](https://github.com/1eminzdmr/navio-android/releases/latest/download/Navio-Mobil.apk)
 
 **Gereksinim:** Android 8.0 (API 26) veya uzeri.
 
@@ -26,4 +26,4 @@ Son surumu indirdikten sonra mevcut Navio uygulamasinin uzerine kur. Android gun
 
 ## Guvenlik
 
-APK'yi yalnizca bu GitHub reposunun [Resmi Releases sayfasindan](https://github.com/oyunyollari/navio-android/releases) indir.
+APK'yi yalnizca bu GitHub reposunun [Resmi Releases sayfasindan](https://github.com/1eminzdmr/navio-android/releases) indir.
